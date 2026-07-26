@@ -1,0 +1,93 @@
+{
+  "schema_version": 2,
+  "title": "Reproduction: Symbol-Equivariant Recurrent Reasoning Models",
+  "emoji": "🎯",
+  "space_id": "Meriem-DH/repro-symbol-equivariant-recurrent-reasoning-models",
+  "paper": null,
+  "tags": [
+    "icml2026-repro",
+    "paper-1YCpxT3t5V"
+  ],
+  "updated_at": "2026-07-26T18:48:28+00:00",
+  "root": {
+    "slug": "index",
+    "title": "Reproduction: Symbol-Equivariant Recurrent Reasoning Models",
+    "file": "pages/index.md",
+    "children": [
+      {
+        "slug": "executive-summary",
+        "title": "Executive summary",
+        "file": "pages/executive-summary/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-1-9x9-sudoku-fsr-gpa-vs-trm-hrm",
+        "title": "Claim 1: 9x9 Sudoku FSR/GPA vs TRM/HRM",
+        "file": "pages/claim-1-9x9-sudoku-fsr-gpa-vs-trm-hrm/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-2-zero-shot-4x4-sudoku-generalization",
+        "title": "Claim 2: Zero-shot 4x4 Sudoku generalization",
+        "file": "pages/claim-2-zero-shot-4x4-sudoku-generalization/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-3-extrapolation-to-16x16-25x25-sudoku",
+        "title": "Claim 3: Extrapolation to 16x16/25x25 Sudoku",
+        "file": "pages/claim-3-extrapolation-to-16x16-25x25-sudoku/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-4-arc-agi-1-2-pass-2",
+        "title": "Claim 4: ARC-AGI-1/2 pass@2",
+        "file": "pages/claim-4-arc-agi-1-2-pass-2/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-5-8-vs-1000-augmentations",
+        "title": "Claim 5: 8 vs ~1000 augmentations",
+        "file": "pages/claim-5-8-vs-1000-augmentations/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-6-d-x-i-x-k-tensors-dual-attention-param-counts",
+        "title": "Claim 6: D x I x K tensors, dual attention, param counts",
+        "file": "pages/claim-6-d-x-i-x-k-tensors-dual-attention-param-counts/page.md",
+        "children": []
+      },
+      {
+        "slug": "conclusion",
+        "title": "Conclusion",
+        "file": "pages/conclusion/page.md",
+        "children": []
+      }
+    ]
+  },
+  "traces": [
+    {
+      "id": "de91cc23-0083-4cdc-91e2-614526e55811",
+      "title": "Reproduction session (Claude Code)",
+      "provider": "Claude Code",
+      "model": "claude-sonnet-5",
+      "started_at": "2026-07-25T17:29:24.640000+00:00",
+      "ended_at": "2026-07-26T18:46:36.579000+00:00",
+      "duration_ms": 91031939,
+      "event_count": 1901,
+      "turn_count": 67,
+      "source_available": true,
+      "attached_at": "2026-07-25T17:41:57+00:00",
+      "index_file": "traces/de91cc23-0083-4cdc-91e2-614526e55811/index.json"
+    }
+  ],
+  "workspace": {
+    "file": "workspace.json",
+    "file_count": 0,
+    "total_size": 0,
+    "bucket_id": "Meriem-DH/repro-symbol-equivariant-recurrent-reasoning-models-artifacts"
+  },
+  "agent_view_tokens": 15838,
+  "trace_view_tokens": 112282,
+  "workspace_view_tokens": 8,
+  "revision": "78b6210cd89f1e353f39"
+}
