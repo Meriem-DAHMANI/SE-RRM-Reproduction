@@ -1,0 +1,19 @@
+{
+  "space_id": "Meriem-DH/repro-symbol-equivariant-recurrent-reasoning-models",
+  "emoji": "🎯",
+  "created_at": "2026-07-25T17:40:49+00:00",
+  "last_page": "claim-6-d-x-i-x-k-tensors-dual-attention-param-counts",
+  "tags": [
+    "icml2026-repro",
+    "paper-1YCpxT3t5V"
+  ],
+  "private": false,
+  "repos_public": false,
+  "embed_content": false,
+  "trace_dataset": "Meriem-DH/repro-symbol-equivariant-recurrent-reasoning-models-traces",
+  "artifacts_bucket": "Meriem-DH/repro-symbol-equivariant-recurrent-reasoning-models-artifacts",
+  "workspace_bucket": "Meriem-DH/repro-symbol-equivariant-recurrent-reasoning-models-artifacts",
+  "trace_publication": "private",
+  "workspace_publication": "private",
+  "local_dashboards": {}
+}
