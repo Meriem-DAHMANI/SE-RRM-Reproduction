@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-26T18:48:28+00:00",
+  "root_name": "SE-RRM",
+  "bucket_id": "Meriem-DH/repro-symbol-equivariant-recurrent-reasoning-models-artifacts",
+  "file_count": 0,
+  "total_size": 0,
+  "files": [],
+  "hub_refs": [
+    {
+      "url": "https://huggingface.co/datasets/sapientinc/sudoku-extreme",
+      "type": "Datasets",
+      "label": "sapientinc/sudoku-extreme"
+    },
+    {
+      "url": "https://huggingface.co/jobs/Meriem-DH/6a651ce5db23d7a7ec1cd2d1",
+      "type": "Jobs",
+      "label": "Meriem-DH/6a651ce5db23d7a7ec1cd2d1"
+    },
+    {
+      "url": "https://huggingface.co/jobs/Meriem-DH/6a6520c57ef3c0846496930b",
+      "type": "Jobs",
+      "label": "Meriem-DH/6a6520c57ef3c0846496930b"
+    },
+    {
+      "url": "https://huggingface.co/jobs/Meriem-DH/6a6528ca7ef3c08464969368",
+      "type": "Jobs",
+      "label": "Meriem-DH/6a6528ca7ef3c08464969368"
+    },
+    {
+      "url": "https://huggingface.co/jobs/Meriem-DH/6a6540b27ef3c08464969474",
+      "type": "Jobs",
+      "label": "Meriem-DH/6a6540b27ef3c08464969474"
+    },
+    {
+      "url": "https://huggingface.co/jobs/Meriem-DH/6a660d82db23d7a7ec1ce41b",
+      "type": "Jobs",
+      "label": "Meriem-DH/6a660d82db23d7a7ec1ce41b"
+    },
+    {
+      "url": "https://huggingface.co/jobs/Meriem-DH/6a65fa847ef3c08464969a20",
+      "type": "Jobs",
+      "label": "Meriem-DH/6a65fa847ef3c08464969a20"
+    },
+    {
+      "url": "https://huggingface.co/jobs/Meriem-DH/6a660df3db23d7a7ec1ce421",
+      "type": "Jobs",
+      "label": "Meriem-DH/6a660df3db23d7a7ec1ce421"
+    },
+    {
+      "url": "https://huggingface.co/jobs/Meriem-DH/6a651f16db23d7a7ec1cd2ee",
+      "type": "Jobs",
+      "label": "Meriem-DH/6a651f16db23d7a7ec1cd2ee"
+    }
+  ]
+}

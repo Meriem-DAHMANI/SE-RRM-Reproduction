@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "sessions": [
+    {
+      "id": "de91cc23-0083-4cdc-91e2-614526e55811",
+      "title": "Reproduction session (Claude Code)",
+      "source_path": "/Users/meriemdahmani/.claude/projects/-Users-meriemdahmani-Desktop-Coding-SE-RRM/de91cc23-0083-4cdc-91e2-614526e55811.jsonl",
+      "provider": "Claude Code",
+      "attached_at": "2026-07-25T17:41:57+00:00",
+      "scrub": true
+    }
+  ]
+}
